@@ -1,4 +1,4 @@
-package com.klu;
+package com.klu.springcore_student;
 
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
